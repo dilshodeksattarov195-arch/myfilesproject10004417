@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "loggereave",
+        "uuid": 18705995,
+        "checksum": "8zfvkq"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "debug"
+    }
+}
